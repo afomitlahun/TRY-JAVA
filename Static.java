@@ -12,11 +12,11 @@ public class Static{
     static int getNumber(){
         return numberInc++ ;
     }
-    double getArea(int num,int num){
+    double getArea(){
         return  radius* radius;
     }
  public static void main (String[] args){
-     Static nu = new Static(5,5);
+     Static nu = new Static();
      nu.getNumber();
      nu.getArea();
    }

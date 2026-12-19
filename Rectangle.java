@@ -28,6 +28,6 @@ public static void main(String[]args){
  Rectangle p1=new Rectangle ();
  Rectangle p2=new Rectangle (3,4);
  p1.disply();
- p2.disply();tt
+ p2.disply();tttt
 }
 }
